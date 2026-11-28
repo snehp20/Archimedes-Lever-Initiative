@@ -45,7 +45,7 @@ const FAQ = [
   ['Can we change our track?', `Yes, but you need to tell us before December 7. Email ${EMAIL}.`],
   ['What if my partner cannot come?', 'You can still compete. You will pitch the project by yourself.'],
   ['Does it cost anything?', 'No. The challenge is completely free.'],
-  ['Can my parents watch?', 'Unfortunately no. Because of capacity limits at the venue, parents and guardians cannot come inside.']
+  ['Can my parents watch?', 'Unfortunately no. Because of capacity limits at the venue, parents and guardians cannot come inside. Volunteers will supervise students the whole time and make sure no one leaves the building.']
 ];
 
 /* ---------- Styles ---------- */
@@ -283,7 +283,7 @@ function dayPage() {
        <div class="tl-row"><span>1 to 4 PM</span><p>Judges visit, then awards. Every student gets a certificate.</p></div>
      </div></div>
      <div class="card"><span class="label">What to bring</span>${checks(['Your model', 'Your trifold', 'A water bottle'])}
-       <p style="margin-top:12px">Unfortunately parents and guardians cannot come inside because of capacity limits at the venue. The event ends at 4:00 PM, so plan your pick up for then.</p></div>
+       <p style="margin-top:12px">Unfortunately parents and guardians cannot come inside because of capacity limits at the venue. Volunteers will be there the whole time, making sure students are safe and that no one leaves the building. The event ends at 4:00 PM, so plan your pick up for then.</p></div>
    </div>
    <div class="card dark" style="display:grid;gap:12px"><span class="label" style="margin:0">The rules</span>${RULES}</div>
    <div><span class="label">FAQ</span><div class="faq">${FAQ.map(([q, a]) => `<div><strong>${esc(q)}</strong><p>${esc(a)}</p></div>`).join('')}</div></div>`,
@@ -307,7 +307,7 @@ function summaryPage() {
        'Arrive at least 10 minutes early.',
        'Get your lanyard at the check in table.',
        'Bring your model, your trifold, and water.',
-       'Parents cannot come inside because of venue capacity.'
+       'Parents cannot come inside because of venue capacity. Volunteers will be there making sure no one leaves the building.'
      ])}</div>
      <div class="card dark"><span class="label">Rules</span>${bullets([
        '<strong>No parent help.</strong> The project has to be your work.',
